@@ -1,7 +1,3 @@
-/**
- * Centralized configuration and standard operating procedures
- * for the data center. Not instantiable - acts purely as a utility holder.
- */
 public final class DatacenterConfig {
 
     public static final String DEFAULT_REGION = "us-east-1";

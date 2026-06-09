@@ -1,6 +1,3 @@
-/**
- * A storage-focused cloud resource, optimized for database indexing.
- */
 public class DatabaseNode extends CloudResource {
 
     private int storageCapacityGb;

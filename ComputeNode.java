@@ -1,6 +1,3 @@
-/**
- * A compute-focused cloud resource, optimized for inference workloads.
- */
 public class ComputeNode extends CloudResource {
 
     private int cpuCores;
